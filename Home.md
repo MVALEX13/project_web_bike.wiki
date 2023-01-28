@@ -9,5 +9,4 @@ basic website in html/css for bikes services.
 to give a sight on the website just download the code on your machine using : 
 `git clone https://github.com/MVALEX13/project_web_bike.git`
 
-
 and open the *.html file using your browser
